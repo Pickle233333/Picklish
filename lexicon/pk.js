@@ -1,0 +1,1 @@
+window.wordleafLexicon("pk",{"pkk":["","","abbr. 库尔德工人党；前激肽释放酶（Prekallikrein）"],"pku":["","n a genetic disorder of metabolism; lack of the enzyme needed to turn phenylalanine into tyrosine results in an accumulation of phenylalanine in the body fluids which causes various degrees of mental deficiency","abbr. [医]苯酮尿症（phenylketonuria）"]});

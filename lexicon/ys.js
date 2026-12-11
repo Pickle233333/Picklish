@@ -1,0 +1,1 @@
+window.wordleafLexicon("ys",{"ys":["","n a silvery metallic element that is common in rare-earth minerals; used in magnesium and aluminum alloys\\nn the 25th letter of the Roman alphabet","abbr. 屈服强度（Yield Strength）；黄斑（Yellow Spot）"]});

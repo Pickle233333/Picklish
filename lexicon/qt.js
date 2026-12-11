@@ -1,0 +1,1 @@
+window.wordleafLexicon("qt",{"qt":["","","abbr. 夸脱（液量单位, quart）；鉴定试验（Qualification Test）"],"qt tan":["","A tan achieved by applying Coppertone's QT (quicktan) lotion~the results are Instant! It was popularized in the 70's!\\n> I Love getting a [QT tan], it's instant & I avoid those harmful UV rays & look glowingly Fantastic!!\\n","使用 Coppertone QT 快速美黑乳液获得的晒黑效果"]});

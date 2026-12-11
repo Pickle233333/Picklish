@@ -1,0 +1,1 @@
+window.wordleafLexicon("nr",{"nr":["","","abbr. 天然橡胶（Natural Rubber）；水平调节控制"],"nra":["","n a powerful lobby that advocates the right to own and bear arms and rejects any gun regulation by the government","abbr. 国家档案登记处（National Register of Archives）"],"nrc":["","n an independent federal agency created in 1974 to license and regulate nuclear power plants","国家研究委员会"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("wl",{"wl":["","","abbr. 水位（waterline或water line）"],"wlan":["","n a local area network that uses high frequency radio signals to transmit and receive data over distances of a few hundred feet; uses ethernet protocol","abbr. 无线局域网（Wirele Local Area Network）"]});

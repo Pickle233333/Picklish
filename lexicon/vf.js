@@ -1,0 +1,1 @@
+window.wordleafLexicon("vf",{"vfas":["","plural of vfa","(vfa 的复数)  [医][=volatile fatty acid]挥发性脂肪酸"],"vfw":["","n. an organization of United States war veterans","abbr. 美国海外退伍军人（Veterans of Foreign Wars）"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("yq",{"yquem":["i:'kem","n a sweet white French wine","n. 依奎姆(依坤)葡萄酒"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("fj",{"fj":["","","n. 斐济"],"fjord":["fjɔ:d","n. a long narrow inlet of the sea between steep cliffs; common in Norway","n. 峡湾"],"fjords":["fjɔ:dz","n. a long narrow inlet of the sea between steep cliffs; common in Norway","n. 峡湾, 海岸峡江( fjord的复数形式 )"]});

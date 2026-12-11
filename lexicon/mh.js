@@ -1,0 +1,1 @@
+window.wordleafLexicon("mh",{"mh":["","","abbr. 报文处理程序（message handler）"],"mhc":["","","abbr. 主要组织相容性复合体（major histocompatibility complex）"],"mhm":["",""," （表示同意或在听对方说话）哦, 嗯"],"mho":["mәj","n a unit of conductance equal to the reciprocal of an ohm","n. 姆欧(电导率单位, ohm的倒数)"],"mhz":["","n one million periods per second","[计] 兆赫兹"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("bn",{"bn":["","","abbr. 护理学士（Bachelor of Nursing）；平衡网络（Balancing Network）"],"bnf":["","","[计] 巴科斯范式; 巴科斯-诺尔范式"],"bnp":["","","abbr. 英国国家党（British National Party）；巴黎国民银行（Banque Nationale de Paris）；脑利钠肽"],"bns":["","plural of bn","(bn 的复数) abbr. 护理学士（Bachelor of Nursing）；平衡网络（Balancing Network）"]});

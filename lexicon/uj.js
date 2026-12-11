@@ -1,0 +1,1 @@
+window.wordleafLexicon("uj",{"ujamaa":[",u:dʒɑ:'mɑ:","","n. 乌贾马(一种农村社会主义组织形式,于20世纪60年代开始推行)"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("kj",{"kj":["","","abbr. [物]千焦耳（功的单位, kilojoule）"]});

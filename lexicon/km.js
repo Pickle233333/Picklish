@@ -1,0 +1,1 @@
+window.wordleafLexicon("km",{"km":["","n a metric unit of length equal to 1000 meters (or 0.621371 miles)","[医] 千米, 公里"],"kms":["","n a metric unit of length equal to 1000 meters (or 0.621371 miles)","abbr. 知识管理系统（Knowledgebase Management System）"],"kmt":["","","abbr. 中国国民党（Kuo Min Tang）"]});

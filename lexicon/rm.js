@@ -1,0 +1,1 @@
+window.wordleafLexicon("rm",{"rm":["","","[计] 识别方式, 资源管理程序, 删除\\n[化] 标准物质"],"rmc":["","","(英国)皇家陆军学院"],"rmi":["","","abbr. 无线电磁方位指示器（Radio Magnetic Indicator）"],"rms":["","","英国邮政, 英国邮船\\n[电] 均方根"]});

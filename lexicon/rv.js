@@ -1,0 +1,1 @@
+window.wordleafLexicon("rv",{"rv":["","n a motorized wheeled vehicle used for camping or other recreational activities","abbr. （设有床位、厨房等野营用的）娱乐车（Recreational Vehicle）；重返大气层飞行器（Reentry Vehicle）；《圣经》的修订本（Revised Version）"],"rve":["","","abbr. radar video extractor 雷达视频信号析取器"]});

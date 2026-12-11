@@ -1,0 +1,1 @@
+window.wordleafLexicon("hg",{"hg":["","n a heavy silvery toxic univalent and bivalent metallic element; the only metal that is liquid at ordinary temperatures\\nn 100 grams","abbr. 标准德语（High German）；手摇发电机（Hand Generator）"],"hgv":["","","abbr. heavy goods vehicle 重型货车"],"hgvs":["","plural of hgv","(hgv 的复数) abbr. heavy goods vehicle 重型货车"]});

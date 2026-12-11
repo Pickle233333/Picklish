@@ -1,0 +1,1 @@
+window.wordleafLexicon("yb",{"yb":["","n a soft silvery metallic element; a rare earth of the lanthanide series; it occurs in gadolinite and monazite and xenotime\\nn a unit of information equal to 1000 zettabits or 10^24 bits\\nn a unit of information equal to 1000 zettabytes or 10^24 bytes\\nn a unit of information equal to 1024 zebibytes or 2^80 bytes","[医] 镱"]});

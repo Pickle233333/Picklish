@@ -1,0 +1,1 @@
+window.wordleafLexicon("rx",{"rx":["'ɑ:r'eks","","n. 处方；治疗方案"]});

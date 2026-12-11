@@ -1,0 +1,1 @@
+window.wordleafLexicon("qo",{"qoph":["kәuf","n the 19th letter of the Hebrew alphabet","n. 希伯莱语第十九个字母"],"qotsa":["","The best band in the world. Ever.\\n> Do you like QOTSA?\\n> Yes. They are the best band in the world. Ever.\\n","Queens of the Stone Age 乐队的缩写"]});

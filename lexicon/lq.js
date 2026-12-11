@@ -1,0 +1,1 @@
+window.wordleafLexicon("lq",{"lqtm":["","\"Laughing quietly to myself.\" A more accurate representation of the human response to funny things seen on the [interweb].\\r\\n\\r\\nWhen people type [lol], rarely are they laughing aloud for the whole world to hear, but merely smiling and laughing quietly to themselves.\\n> Boner jokes cause me to LQTM.\\n","暗自发笑（缩写）"]});

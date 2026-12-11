@@ -1,0 +1,1 @@
+window.wordleafLexicon("vc",{"vc":["","","[计] 虚拟计算机"],"vcd":["","","[电] 可变电容二极体的简写"],"vcr":["","n a magnetic tape recorder for recording (and playing back) TV programs","[化] 长春新碱"],"vcrs":["","n a magnetic tape recorder for recording (and playing back) TV programs","n. 录象机（VCR复数）"]});

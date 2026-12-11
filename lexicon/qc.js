@@ -1,0 +1,1 @@
+window.wordleafLexicon("qc",{"qc":["","","[化] 质量管理"],"qcd":["","n. a theory of strong interactions between elementary particles (including the interaction that binds protons and neutrons in the nucleus); it assumes that strongly interacting particles (hadrons) are made of quarks and that gluons bind the quarks together","abbr. 质量检查处（Quality Control Division）"]});

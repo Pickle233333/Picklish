@@ -1,0 +1,1 @@
+window.wordleafLexicon("oq",{"oquassa":["әu'kwæsә","n. A small, handsome trout (Salvelinus oquassa), found in\\n   some of the lakes in Maine; -- called also blueback trout.","n. [鱼]蓝背红点鲑(产于美国缅因州西部奥夸萨湖)"]});

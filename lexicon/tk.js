@@ -1,0 +1,1 @@
+window.wordleafLexicon("tk",{"tk":["","","abbr. 菊池武夫（品牌名, TAKEO KIKUCHI的缩写）"],"tko":["","n. a knockout declared by the referee who judges one boxer unable to continue","abbr. 技术性击倒, 技术得胜（Technical Knockout）"]});

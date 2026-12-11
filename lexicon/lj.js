@@ -1,0 +1,1 @@
+window.wordleafLexicon("lj",{"lj":["","","abbr. 救生短上衣（Life Jacket）；上诉法院法官（Lord Justice）"],"ljj":["","","abbr. 林俊杰；罗家军（拼音首字母缩写）"],"ljubljana":["'lju:bljɑ:nɑ:","n. the capital of Slovenia","卢布尔雅那[南斯拉夫西北部城市]"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("gf",{"gf":["","","[化] 凝胶过滤法; 凝胶过滤色谱法; 生长因子"]});

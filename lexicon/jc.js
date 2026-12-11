@@ -1,0 +1,1 @@
+window.wordleafLexicon("jc",{"jc":["","","abbr. 法学家（jurisconsult）"],"jcb":[",dʒei si: 'bi:","","abbr. 作业控制块（Job Control Block）；日本国际信用卡公司（Japan Credit Bureau）"]});

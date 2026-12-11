@@ -1,0 +1,1 @@
+window.wordleafLexicon("jb",{"jb":["","","abbr. 分线盒（Junction Box）"]});

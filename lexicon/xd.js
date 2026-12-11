@@ -1,0 +1,1 @@
+window.wordleafLexicon("xd",{"xdddddddd":["","A smiley similar to XD. Every D added to its end adds to its greatness.\\n> skullfire: Wasup biatch!\\n> EotT: XD!\\n> skullfire: XDDDDDDDD!\\n","表示大笑的表情符号；D越多表示笑得越厉害"]});

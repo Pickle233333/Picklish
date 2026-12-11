@@ -1,0 +1,1 @@
+window.wordleafLexicon("uw",{"uwarowite":["ʊ'wɑ:rəəʊaɪt","n. Ouvarovite."," 钙铬榴石"],"uwe":["","","n. 乌维（男子名）"],"uws":["","-s form of uw","(uw 的第三人称 -s形式) abbr. 华盛顿大学（University of Washington）；水下的（Underwater）；超声波（Ultrasonic Wave）"]});

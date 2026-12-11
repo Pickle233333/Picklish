@@ -1,0 +1,1 @@
+window.wordleafLexicon("bv",{"bv":["","","abbr. 法国国际检验局（Bureau Veritas）；圣母玛利亚（Blessed Virgin）；票面价值（Book Value）；布韦岛（Bouvet Island）"],"bvd":["","n. trademark for men's underwear","abbr. 牛病毒性腹泻（bovine virus diarrhea）\\nabbr. 牛粘膜综合症（bovine virus diarrhea）"],"bvds":["'bi:'vi:'di:z","n trademark for men's underwear","<美>(一套)内衣"]});

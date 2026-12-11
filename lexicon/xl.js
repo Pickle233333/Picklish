@@ -1,0 +1,1 @@
+window.wordleafLexicon("xl",{"xl":["","n the cardinal number that is the product of ten and four\\ns being ten more than thirty","abbr. 特大号（extra large）"],"xli":["","s being one more than forty","abbr. extra-low interstitial 特低空隙"],"xls":["","n the cardinal number that is the product of ten and four","n. [计]Microsoft Excel工作簿格式"]});

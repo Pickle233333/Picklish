@@ -1,0 +1,49 @@
+nav,.choices,.pron-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav a,.choices button{color:var(--green);text-decoration:none;font-weight:450;padding:8px 14px;border-radius:10px;border:1px solid transparent}
+nav a[aria-current],.choices button[aria-pressed=true]{background:var(--green);color:white}
+.choices button{border-color:var(--line);background:white}
+.study{padding-top:38px;min-height:68vh}
+.study h1{font:450 clamp(2.1rem,5vw,3.4rem)/1.2 var(--song);letter-spacing:-.04em;margin:0 0 20px}
+.study h2{margin:0 0 18px}
+.library{display:grid;grid-template-columns:minmax(200px,.9fr) minmax(0,2fr);gap:18px;margin-top:18px;align-items:start}
+#test .library{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.book-title,.option{border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);text-align:left;padding:12px;width:100%;margin:4px 0}
+.book-title[aria-pressed=true],.option:hover{background:#e8f1e7;border-color:#aad0b5}
+#article h2{font:500 clamp(1.8rem,4vw,3rem)/1.12 var(--serif);margin-top:10px}
+#article p{font:1.18rem/1.7 var(--serif)}
+#article details{border-top:1px solid var(--line);padding:12px 0;margin:12px 0}
+summary{cursor:pointer}
+#article small,.pronunciations small,#exercise small{color:var(--muted)}
+.pronunciations{display:grid;gap:7px;margin:16px 0}
+.pron-row b,.mark{font-size:.875rem}
+#test form,.book-row{display:grid;gap:8px;margin:10px 0}
+#test input{width:100%;padding:10px 12px;background:#f6faf6;border:1px solid var(--line);border-radius:8px;margin-top:5px}
+#test label{font-size:.9rem}
+.book-row{grid-template-columns:1fr auto;border-top:1px solid var(--line);padding-top:10px}
+.book-row small{grid-column:1/-1}
+.mark.pass{color:#176e36}.mark.miss{color:#ab2929}
+#exercise{margin-top:20px}#exercise button{margin:3px}
+@media(max-width:680px){.library,#test .library{grid-template-columns:1fr}.top{padding:0 12px;gap:4px}nav{gap:1px}nav a{padding:7px 9px}}
+.feng-reaction:not([hidden]){position:fixed;z-index:5;bottom:clamp(20px,5vh,52px);right:clamp(16px,4vw,60px);display:grid;justify-items:center;gap:5px;pointer-events:none}
+.feng-reaction img{width:clamp(84px,17vw,168px);height:auto;max-height:24vh;object-fit:contain;filter:drop-shadow(0 4px 9px #142b2230)}
+.feng-reaction strong{background:white;border:1px solid var(--line);border-radius:16px;padding:6px 14px}
+.feng-reaction[data-direction=side] img{animation:feng-side .34s ease-in-out 3}
+@keyframes feng-side{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px) rotate(-4deg)}75%{transform:translateX(8px) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.feng-reaction[data-direction] img{animation:none}}
+.card-layout{grid-template-columns:minmax(0,1.65fr) minmax(240px,1fr)}
+.learn-card{padding:clamp(20px,4vw,42px)}
+.learn-card h2{font:500 clamp(2.4rem,5vw,4rem)/1.12 var(--serif);overflow-wrap:anywhere}
+.card-definition{font:1.36rem/1.5 var(--serif)}
+#card-position,#deck-count,#card-feedback{color:var(--muted)}
+#card-feedback{display:block;margin-top:15px}
+.deck-library label,.deck-library details{display:block;margin:14px 0}
+#deck-search{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px}
+.deck-library .book-title{min-height:44px}.learn-card button,.deck-library button{min-height:44px}
+@media(max-width:760px){.card-layout{grid-template-columns:1fr}.top{height:auto;min-height:65px;flex-wrap:wrap;padding:9px 12px}.top nav{flex-wrap:wrap}.top nav a{padding:10px 8px}.learn-card{padding:20px}}
+.card-example{font:italic 1.18rem/1.65 var(--serif);border-left:3px solid #9cc6aa;padding-left:14px}
+.entry-link{border:0;background:none;color:var(--green);text-decoration:underline;padding:4px 0}
+.learn-card .reverse-prompt{font:400 1.65rem/1.5 var(--song)}
+#card-actions .primary{color:white;background:var(--green)}
+
+.book-row button{justify-self:start}.top nav{flex-wrap:wrap}@media(max-width:650px){.top{height:auto;align-items:flex-start;flex-direction:column;padding:12px 16px;gap:8px}.top nav{width:100%;justify-content:space-between;gap:4px}.top nav a{font-size:.9rem;padding:6px 2px}}
+

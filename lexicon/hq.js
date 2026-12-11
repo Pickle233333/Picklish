@@ -1,0 +1,1 @@
+window.wordleafLexicon("hq",{"hq":["","n the military installation from which a commander performs the functions of command","司令部, 指挥部, 总部, 总店"],"hqs":["","n. the military installation from which a commander performs the functions of command","5-磺基-8-羟基喹啉（5-sulfo-8-hydroxyquinoline）"]});

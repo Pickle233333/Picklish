@@ -1,0 +1,1 @@
+window.wordleafLexicon("nn",{"nn":["","","abbr. neural network 神经网络；Network Node 网络结点"],"nne":["","n. the compass point that is midway between north and northeast","abbr. 北东北（North-North-East）"],"nnw":["","n. the compass point that is midway between north and northwest","abbr. 北西北（north-northwest）；国民福利指标（Net National Welfare）"]});

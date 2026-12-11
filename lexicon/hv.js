@@ -1,0 +1,1 @@
+window.wordleafLexicon("hv",{"hvs":["","","abbr. 高压电火花（High-Voltage Spark）"]});

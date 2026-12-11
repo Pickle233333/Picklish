@@ -1,0 +1,1 @@
+window.wordleafLexicon("nv",{"nv":["","n a state in the southwestern United States","[电] 十亿分之一伏"],"nvocc":["","","abbr. 无船承运人（Non-vessel Operating Common Carrier）"],"nvq":["ˌen vi: ˈkju:","","abbr. National Vocational Qualification 国家职业合格证书"],"nvqs":["","plural of nvq","(nvq 的复数) abbr. National Vocational Qualification 国家职业合格证书"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("jh",{"jh":["","","abbr. 保幼激素（juvenile hormone）"]});

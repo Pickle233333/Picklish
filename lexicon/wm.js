@@ -1,0 +1,1 @@
+window.wordleafLexicon("wm",{"wm":["","","abbr. 水表（water flowmeter）；威廉（William）"],"wmc":["","","abbr. （美国）战时人力委员会（War Manpower Commission）；世界气象中心（World Meteorological Centre）"],"wmd":["","n a weapon that kills or injures civilian as well as military personnel (nuclear and chemical and biological weapons)","abbr. 大规模杀伤性武器（weapon of mass destruction）"]});

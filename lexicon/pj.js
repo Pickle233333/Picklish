@@ -1,0 +1,1 @@
+window.wordleafLexicon("pj",{"pj":["","","abbr. 有功电度表；圆周喷射（Peripheral Jet）"],"pj's":["'pi:dʒeiz,pi:'dʒeiz","n (usually plural) loose-fitting nightclothes worn for sleeping or lounging; have a jacket top and trousers","n. (=pajamas)睡衣, 宽长裤"]});

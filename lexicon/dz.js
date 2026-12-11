@@ -1,0 +1,1 @@
+window.wordleafLexicon("dz",{"dzeren":["zә'ren","n. Alt. of Dzeron","黄羚, 黄羊"],"dziggetai":["'dʒi^itai","n Mongolian wild ass","n. [动]骞驴"],"dzos":["","plural of dzo","(dzo 的复数) n.[动]犏牛( 普通牛和牦牛的杂交种)"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("jt",{"jt":["","","abbr. 连接（joint）；接合（joint）"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("jw",{"jw":["","","abbr. 水套（jacket of water）"]});

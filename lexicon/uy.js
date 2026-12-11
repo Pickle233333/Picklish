@@ -1,0 +1,1 @@
+window.wordleafLexicon("uy",{"uygur":["","n. a member of a people who speak Uighur and live in Xinjiang and adjacent areas\\nn. the Turkic language spoken by approximately 7,000,000 Uighur in extreme northwestern China\\nn. the script (derived from Aramaic) used to write the Uighur language","n. 维吾尔族"],"uygurs":["","plural of uygur","(uygur 的复数) n. 维吾尔族"]});

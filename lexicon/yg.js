@@ -1,0 +1,1 @@
+window.wordleafLexicon("yg",{"ygdrasil":["'i^drәsil","n (Norse mythology) a huge ash tree whose roots and branches hold the earth and Heaven and Hell together","n. (北欧神话中的)乾坤树"],"yggdrasil":["","n. (Norse mythology) a huge ash tree whose roots and branches hold the earth and Heaven and Hell together","n. [神话中的] 宇宙树"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("j",{"j":["dʒei","n. the 10th letter of the Roman alphabet","n. 字母j"],"j-cloths":["","plural of j-cloth","(j-cloth 的复数)  J清洁布；轻软抹布"],"j-types":["","plural of j-type","(j-type 的复数) abbr. Jungian judging type 易雍学判定的类型"]});

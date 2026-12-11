@@ -1,0 +1,1 @@
+window.wordleafLexicon("k",{"k":["kei","n. the 11th letter of the Roman alphabet\\nn. street names for ketamine","[计] 键, 关键字, 千, 千字节\\n[医] 钾(19号元素)"],"k-factors":["","plural of K-factor","(K-factor 的复数) [医] K系数, [中子]增殖系数"],"k-meson":["","n an unstable meson produced as the result of a high-energy particle collision","[化] K介子"]});

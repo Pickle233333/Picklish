@@ -1,0 +1,1 @@
+window.wordleafLexicon("vh",{"vhf":["","n a group of illnesses caused by a viral infection (usually restricted to a specific geographic area); fever and gastrointestinal symptoms are followed by capillary hemorrhage\\nn 30 to 300 megahertz","n. 甚高频\\n[电] 特高频"],"vhs":["","","abbr. 家用录像系统（Video Home System）"]});

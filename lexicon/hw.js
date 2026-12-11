@@ -1,0 +1,1 @@
+window.wordleafLexicon("hw",{"hw":["","","abbr. 半波（Half Wave）；热水（hot water）；硬件（Hardware）"]});

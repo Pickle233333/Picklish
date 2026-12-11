@@ -1,0 +1,1 @@
+window.wordleafLexicon("tx",{"tx":["","n the second largest state; located in southwestern United States on the Gulf of Mexico","[计] 终端执行程序\\n[医] 结核菌素X(接触性结核菌素的衍生物)"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("jr",{"jr":["","n a son who has the same first name as his father","abbr. 初级, 小 Junior"],"jrs":["","plural of jr\\nn a son who has the same first name as his father","(jr 的复数) abbr. 初级, 小 Junior"]});

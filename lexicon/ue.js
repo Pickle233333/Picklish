@@ -1,0 +1,1 @@
+window.wordleafLexicon("ue",{"uefa":["","","abbr. 欧洲足球协会联盟（Union of European Football Association）"],"ues":["","-s form of ue","(ue 的第三人称 -s形式) abbr. 统一标准装置（Unified Equipment）；用户体验设计（Users Experience Design）"]});

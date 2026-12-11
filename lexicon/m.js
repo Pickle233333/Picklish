@@ -1,0 +1,1 @@
+window.wordleafLexicon("m",{"m":["em","n. the 13th letter of the Roman alphabet","[计] 尾数, 主要, 媒体, 介质, 中等, 存储器, 方式, 分, 模, 乘法器, 兆, 毫\\n[医] 容积克分子(溶液), 容模的"],"m-ps":["","plural of m-p","(m-p 的复数) abbr. metal-point 金属点"],"m-ways":["","plural of m-way","(m-way 的复数) abbr. Motorway 汽车道"]});

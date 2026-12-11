@@ -1,0 +1,1 @@
+window.wordleafLexicon("tq",{"tqm":["","","abbr. 全面质量管理total quality management"]});

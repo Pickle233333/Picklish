@@ -1,0 +1,1 @@
+window.wordleafLexicon("nw",{"nw":["","n the compass point midway between north and west; at 315 degrees","[电] 十亿分之一瓦"],"nws":["","n the compass point midway between north and west; at 315 degrees","[经] 新闻"]});

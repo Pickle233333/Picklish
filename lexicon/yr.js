@@ -1,0 +1,1 @@
+window.wordleafLexicon("yr",{"yr":["","n a period of time containing 365 (or 366) days","[计] 年\\n[经] 年"],"yrds":["","plural of yrd","(yrd 的复数)  [医][=Yangtze River disease]扬子江病"],"yrs":["","n a period of time containing 365 (or 366) days","abbr. 年（years）；你们的（yours）"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("uc",{"uc":["","","[计] 单通道, 设备校验"],"uca":["","n. fiddler crabs","abbr. upper control area 上部控制区"],"ucas":["","plural of uca","(uca 的复数) abbr. upper control area 上部控制区"],"ucla":["","","abbr. 加州大学洛杉矶分校（University of California at Los Angeles）"],"ucta":["",""," [医][=Urine Collection/Transfer Assembly]尿收集/转换装置"]});

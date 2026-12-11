@@ -1,0 +1,1 @@
+window.wordleafLexicon("zr",{"zr":["","n a lustrous grey strong metallic element resembling titanium; it is used in nuclear reactors as a neutron absorber; it occurs in baddeleyite but is obtained chiefly from zircon","[医] 锆(40号元素)"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("zz",{"zz":["","","n. Z字形, 锯齿形（等于zigzag）"],"zz top":["","a kick ass rock band that i listen to every day, NOT to be confused with all of the rest of the southern/mid western garbage crap\\n> ZZ top is the shit!\\n","美国摇滚乐队ZZ Top"],"zzz":["","","int. 打鼾声"]});

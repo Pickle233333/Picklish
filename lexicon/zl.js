@@ -1,0 +1,1 @@
+window.wordleafLexicon("zl",{"zloties":["","plural of zloty\\nn. the basic unit of money in Poland","(zloty 的复数) n. 兹罗提(波兰货币单位)"],"zloty":["'zlɒti","n. the basic unit of money in Poland","n. 兹罗提(波兰货币单位)"],"zlotys":["","plural of zloty\\nn. the basic unit of money in Poland","(zloty 的复数) n. 兹罗提(波兰货币单位)"]});

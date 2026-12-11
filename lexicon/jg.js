@@ -1,0 +1,1 @@
+window.wordleafLexicon("jg",{"jg":["","","abbr. 少尉（junior grade）"]});

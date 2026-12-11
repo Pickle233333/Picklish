@@ -1,0 +1,1 @@
+window.wordleafLexicon("f",{"f":["ef","n. the 6th letter of the Roman alphabet","[计] 故障, 假, 法拉, 字段, 标记, 特征, 分数, 频率, 函数, 功能"],"f-ed":["","past participle of F-","(F- 的过去分词) [电] F负"],"f-holes":["","plural of f-hole","(f-hole 的复数)  （小提琴等上的）f形音孔"],"f-words":["","plural of f-word","(f-word 的复数) n. 那个以f开头的词（此处指fuck性交）"]});

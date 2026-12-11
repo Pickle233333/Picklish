@@ -1,0 +1,1 @@
+window.wordleafLexicon("wn",{"wnas":["","plural of wna","(wna 的复数) abbr. Napakiak, Alaska 美国; Western North America 美国西北航空公司; Winter North Atlantic 北大西洋冬季航线（为冬季船只绕行北大西洋而标记的航线）; Washington, DC, National Airport 华盛顿特区国家机场"],"wnw":["","n. the compass point midway between west and northwest","abbr. 西西北（west-north-west）"]});

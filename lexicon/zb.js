@@ -1,0 +1,1 @@
+window.wordleafLexicon("zb",{"zb":["","n a unit of information equal to 1000 exabits or 10^21 bits\\nn a unit of information equal to 1000 exabytes or 10^21 bytes\\nn a unit of information equal to 1024 exbibytes or 2^70 bytes","abbr. 硼酸锌（zinc borate）"],"zbigniew":["","","兹比格纽（人名）"]});

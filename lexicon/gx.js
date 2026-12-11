@@ -1,0 +1,1 @@
+window.wordleafLexicon("gx",{"gx":["","","abbr. 邻二甲苯"]});

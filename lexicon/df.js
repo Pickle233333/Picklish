@@ -1,0 +1,1 @@
+window.wordleafLexicon("df",{"df":["","","[计] 数据区, 目的区, 设备标志, 磁盘文件, 倍频"],"dfc":["","","abbr. data format converter 数据格式转换器; discriminant function coefficient 判别式系数; dry-filled capsules 干填胶囊"],"dfcs":["","plural of dfc","(dfc 的复数) abbr. data format converter 数据格式转换器; discriminant function coefficient 判别式系数; dry-filled capsules 干填胶囊"]});

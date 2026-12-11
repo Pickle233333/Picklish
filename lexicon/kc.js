@@ -1,0 +1,1 @@
+window.wordleafLexicon("kc",{"kc":["","n one thousand periods per second","[计] 千周, 千赫\\n[医] 千周"],"kcals":["","plural of Kcal","(Kcal 的复数) [医] 千卡, 大卡"],"kcl":["","","abbr. 基尔霍夫电流定律（Kirchhoff's circuit laws）\\n氯化钾"],"kcs":["","n. one thousand periods per second","每秒千字符"]});

@@ -1,0 +1,1 @@
+window.wordleafLexicon("fb",{"fb":["","","消防队, 水上飞机, 飞船, 运货单, 后卫\\n[计] 文件块, 固定块"],"fbas":["","plural of fba","(fba 的复数) abbr. fighter-bomber aircraft 战斗轰炸机; fighter-bomber attack 战斗轰炸机攻击"],"fbi":["","n a federal law enforcement agency that is the principal investigative arm of the Department of Justice","美国联邦调查局\\n[经] 美国联邦调查局"]});

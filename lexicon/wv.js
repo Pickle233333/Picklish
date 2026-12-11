@@ -1,0 +1,1 @@
+window.wordleafLexicon("wv",{"wv":["","n a state in east central United States","abbr. 工作电压（Working Voltage）；西弗吉尼亚（West Virginia）"],"wvs":["","n. a state in east central United States","abbr. （英国）妇女志愿服务队（Women's Voluntary Service）"]});

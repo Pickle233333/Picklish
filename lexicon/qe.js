@@ -1,0 +1,1 @@
+window.wordleafLexicon("qe",{"qed":["","n a relativistic quantum theory of the electromagnetic interactions of photons and electrons and muons","abbr. quantitative evaluative device 定量可估价的装置; quantum electrodynamics 量子电动力学; quick-reaction dome 快速反应罩"]});

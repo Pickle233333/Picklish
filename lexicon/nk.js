@@ -1,0 +1,1 @@
+window.wordleafLexicon("nk",{"nk":["","","abbr. 日本海事协会（Nippon Kaiji Kyokai）；北加拿大航空公司（North Canada Air Ltd）"],"nkrumah":["","","恩克鲁玛"],"nkvd":["","","abbr. （俄）内务人民委员部（Narodnyi Komissariat Vnutrennikh Del）"]});

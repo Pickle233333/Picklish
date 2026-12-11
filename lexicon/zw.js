@@ -1,0 +1,1 @@
+window.wordleafLexicon("zw",{"zweig":["","n. Austrian writer (1881-1942)","茨威格（人名）"],"zwieback":["'zwi:bæk","n slice of sweet raised bread baked again until it is brown and hard and crisp","<德>n.烤干面包( 常用鸡蛋甜面包烤成的一种面包片)"],"zwingli":["","n. Swiss theologian whose sermons began the Reformation in Switzerland (1484-1531)","n. (Zwingli)人名；(德)茨温利"]});

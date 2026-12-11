@@ -1,0 +1,1 @@
+window.wordleafLexicon("ih",{"ihram":["i'rɑ:m","n. The peculiar dress worn by pilgrims to Mecca.","n. 伊斯兰教朝圣服, 穿朝圣服时的神圣状态"],"ihs":["","plural of ih","(ih 的复数) abbr. 测量端（Instrument Head）；间接加热（Indirect Heating）；反时针（Inverted Hour）"]});

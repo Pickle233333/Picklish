@@ -1,0 +1,1 @@
+window.wordleafLexicon("sj",{"sj":["","","abbr. 耶稣会（Society of Jesus）；软焊接头（Soldered Joint）"],"sjaelland":["'ʃelɑ:n,'sje-","n the largest island of Denmark and the site of Copenhagen","<丹麦语>=Zealand"],"sjamboks":["","plural of sjambok","(sjambok 的复数) n. 犀皮鞭, 粗皮鞭"]});

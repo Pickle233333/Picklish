@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="先读英文释义，再看中文。点选释义中的单词，即可继续查词。">
+<title>Picklish · 英英词典</title>
+<link rel="stylesheet" href="fonts/song/index.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="study.css">
+<header class="top"><a class="brand" href="#dictionary"><span class="logo" aria-hidden="true">P</span> Picklish</a><nav aria-label="学习页面"><a href="#dictionary">词典</a><a href="#cards">背单词</a><a href="#test">测试</a></nav></header>
+<main id="dictionary">
+  <section class="hero">
+    <div class="kicker" lang="en">THE ENGLISH DICTIONARY</div>
+    <h1 lang="en">A closer look<br>at <em>words.</em></h1>
+    <p>先读英文释义，需要时再看中文。</p>
+    <form id="search" role="search">
+      <label class="sr" for="query">输入英文单词或短语</label>
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+      <input id="query" type="search" placeholder="输入英文单词或短语" autocomplete="off" required maxlength="80">
+      <button class="search-button">查词</button>
+    </form>
+    <div class="suggestions" aria-label="试试这些词"><span>试试看</span> <button data-search="curiosity">curiosity</button><button data-search="serendipity">serendipity</button><button data-search="resilient">resilient</button></div>
+  </section>
+  <div class="workspace">
+    <section id="entry" class="card" aria-label="查询结果"></section>
+    <aside class="side">
+      <section id="quick" class="card quick" aria-label="随文查词">
+        <div class="kicker">QUICK LOOKUP</div>
+        <h2>随文查词</h2>
+        <p>轻点单词可预览。选中英文单词，再点「搜索」，可查看完整释义。</p>
+      </section>
+      <section class="card recent" aria-label="最近查询"><h2>最近查询</h2><div id="recent"></div></section>
+    </aside>
+  </div>
+</main>
+<main id="cards" class="study" hidden>
+  
+  
+  <div class="library card-layout">
+    <section class="card learn-card" aria-label="推荐词卡">
+      <div id="card-face" aria-live="polite"></div><p id="card-position"></p>
+      <div id="card-actions" class="choices"></div><small id="card-feedback" role="status"></small>
+    </section>
+    <section class="card deck-library"><h2>浏览词库</h2><p id="deck-count">正在准备词卡…</p>
+      <label for="deck-search">搜索英文单词</label><input id="deck-search" type="search" autocomplete="off" placeholder="例如 adapt">
+      <label><input type="checkbox" id="only-frequent"> 只看高频词</label>
+      <div id="deck-list"></div><div id="deck-pages" class="choices"></div>
+      <details><summary>词表与复习方式</summary><p>词目选自 Qwerty Learner 的雅思综合、阅读考点、真题高频和听力高频词表，收录有英汉释义的词条。高频标记沿用来源词表的分类。</p><p>连续答对三轮选择后过关。首次过关的词次日复习，此后间隔为 3、7、14、30、60 天。到期复习答错会自动加入生词本。复习进度保存在当前浏览器。</p><a href="https://github.com/RealKai42/qwerty-learner/tree/master/public/dicts" target="_blank" rel="noopener">查看来源词表</a> · <a href="https://github.com/ankitects/anki" target="_blank" rel="noopener">Anki 间隔复习参考</a> · <a href="card-sources/examples.txt" target="_blank" rel="noopener">例句来源及署名</a></details>
+    </section>
+  </div>
+</main>
+<main id="test" hidden class="study"><h1>生词复习</h1><div class="library"><section class="card"><h2>我的生词本</h2><form id="add-word"><label>英文单词<input id="new-word" required maxlength="80" placeholder="例如 resilient"></label><label>中文释义（可选）<input id="new-meaning" maxlength="200" placeholder="留空自动查词"></label><button class="primary">加入生词本</button></form><p id="book-status" role="status"></p><div id="book"></div></section><section class="card"><h2>复习练习</h2><div class="choices"><button data-mode="spell">听音拼写</button><button data-mode="choice">选择中文</button></div><div id="exercise" aria-live="polite"></div></section></div></main>
+<footer>Picklish <span>·</span> <a href="https://dictionaryapi.dev/" target="_blank" rel="noopener noreferrer">Free Dictionary API</a> <span>·</span> <a href="https://www.oxfordlearnersdictionaries.com/" target="_blank" rel="noopener noreferrer">Oxford Learner’s Dictionaries</a></footer>
+<button id="selection-search" type="button" popover="manual">搜索</button>
+<dialog id="word-dialog" aria-label="完整词条">
+  <div class="dialog-bar"><strong>完整词条</strong><button class="secondary" type="button" id="dismiss">关闭</button></div>
+  <div id="dialog-entry"></div>
+</dialog>
+<script src="sounds.js" defer></script>
+<script src="app.js" defer></script>
+<script src="study.js" defer></script>
+<script src="cards.js" defer></script>
+</html>

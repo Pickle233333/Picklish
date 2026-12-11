@@ -1,0 +1,1 @@
+window.wordleafLexicon("ln",{"ln":["","","abbr. 自然对数（Napierian Logarithm）；液态氮（Liquid Nitrogen）"],"lner":["","","abbr. London North-Eastern Railway <英>伦敦东北铁路"],"lng":["","","abbr. 液化天然气（Liquefied Natural Gas）"]});

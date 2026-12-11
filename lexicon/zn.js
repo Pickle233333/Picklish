@@ -1,0 +1,1 @@
+window.wordleafLexicon("zn",{"zn":["","n a bluish-white lustrous metallic element; brittle at ordinary temperatures but malleable when heated; used in a wide variety of alloys and in galvanizing iron; it occurs naturally as zinc sulphide in zinc blende","[医] 锌(30号元素)"]});

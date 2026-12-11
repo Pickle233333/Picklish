@@ -1,0 +1,1 @@
+window.wordleafLexicon("jp",{"jp":["","","n. 治安官, 地方司法官\\n[计] 作业处理器"]});

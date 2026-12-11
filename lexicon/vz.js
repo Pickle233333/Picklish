@@ -1,0 +1,1 @@
+window.wordleafLexicon("vz",{"vzv":["","","abbr. 水痘带状疱疹病毒（varicella zoster virus）"]});

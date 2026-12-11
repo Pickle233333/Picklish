@@ -1,0 +1,1 @@
+window.wordleafLexicon("cx",{"cx":["","s being ten more than one hundred","[计] 上下文环境命令"],"cxl":["","s being ten more than one hundred thirty","abbr. Calexico; California 美国; 加利福尼亚州; 卡莱克西科机场（代码）"],"cxx":["","s being ten more than one hundred ten"," 用C++语言编写的源代码文件"]});

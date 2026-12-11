@@ -1,0 +1,1 @@
+window.wordleafLexicon("ua",{"uae":["","","阿拉伯联合酋长国"],"uakari":["","n. Same as Ouakari.","秃猴"],"uaps":["","plural of uap","(uap 的复数) abbr. unexplained atmospheric phenomenon 不明大气现象"],"uars":["","plural of uar","(uar 的复数)  [医][=upper airway resistance]上气道阻力"],"uas":["","plural of UA","(UA 的复数) [计] 一致阵列, 用户区, 用户代理程序"]});

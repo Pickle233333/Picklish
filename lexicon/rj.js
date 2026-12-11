@@ -1,0 +1,1 @@
+window.wordleafLexicon("rj",{"rj":["","","abbr. 交叉路口（road junction）"]});

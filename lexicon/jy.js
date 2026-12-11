@@ -1,0 +1,1 @@
+window.wordleafLexicon("jy",{"jylland":["'ju:læn","n peninsula in northern Europe that forms the continental part of Denmark and a northern part of Germany","<丹麦语>=Jutland"],"jynx":["dʒiŋks","n wrynecks","n. [鸟]蚁鴷"]});

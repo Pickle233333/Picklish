@@ -1,0 +1,1 @@
+window.wordleafLexicon("qb",{"qb":["","","abbr. 定量（电生理）电池（quantitative（electrophysiological）battery）"]});
