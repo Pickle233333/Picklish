@@ -59,7 +59,7 @@ function interactiveText(tag, text, className) {
   return node;
 }
 
-async function getLocal(word) {
+async function loadShard(word) {
   const key = word.slice(0, 2).replace(/[^a-z]/g, '');
   if (!shards.has(key)) {
     shards.set(key, new Promise(resolve => {
@@ -71,11 +71,16 @@ async function getLocal(word) {
       };
       receiveShard.set(key, finish);
       script.src = 'lexicon/' + key + '.js';
-      script.onload = script.onerror = () => finish({});
+      script.onerror = () => {shards.delete(key);finish({});};
+      script.onload = () => {if(receiveShard.has(key)) finish({});};
       document.head.append(script);
     }));
   }
-  const shard = await shards.get(key);
+  return shards.get(key);
+}
+
+async function getLocal(word) {
+  const shard = await loadShard(word);
   return Object.hasOwn(shard, word) ? shard[word] : [];
 }
 
@@ -89,7 +94,7 @@ async function getEntry(word) {
   if (definitions) {
     const groups = new Map();
     for (const line of definitions.split('\\n')) {
-      const match = line.match(/^([a-z]+)\.\s+(.+)$/);
+      const match = line.match(/^(n|v|a|s|r|adj|adv)\.?\s+(.+)$/);
       const pos = match ? posNames[match[1]] || match[1] : '';
       if (!groups.has(pos)) groups.set(pos, []);
       if (line.trim()) groups.get(pos).push({definition:match ? match[2] : line});
@@ -154,6 +159,7 @@ function render(target, word, result, compact) {
   if (!compact) target.append(element('h3', 'ENGLISH DEFINITION', 'section-title'));
   if (result.groups?.length) definitionsInto(target, result.groups, compact);
   else target.append(status(result.unavailable ? '暂时无法连接在线词典，请稍后重试。' : '没有找到英文释义。'));
+  if (!compact && result.groups?.length) showRelated(target,word,result);
   if (!compact || result.chinese) {
     target.append(element(compact ? 'h4' : 'h3', '中文释义', 'section-title'));
     target.append(element('p', result.chinese ? result.chinese.split('\\n').join('\n') : '暂未收录此词的中文释义。', 'chinese'));
@@ -180,6 +186,7 @@ function resetQuick() {
 
 async function search(value, remember = true) {
   const word = value.trim().toLowerCase().replaceAll('’', "'").replace(/\s+/g, ' ');
+  closeMatches();
   const request = ++mainRequest;
   resetQuick();
   if (!valid.test(word) || word.length > 80) {
@@ -227,12 +234,14 @@ function updateSelection() {
   const selection = window.getSelection();
   const word = selection?.toString().trim().toLowerCase().replaceAll('’', "'") || '';
   if (!selection?.rangeCount || !valid.test(word) || word.includes(' ') || word.length > 80) {
-    selectionSearch.hidePopover();
+    selectionSearch.hidePopover?.();
+    if (!selectionSearch.hidePopover) selectionSearch.hidden=true;
     return;
   }
   const rect = selection.getRangeAt(0).getBoundingClientRect();
   if (!rect.width || rect.bottom < 0 || rect.top > innerHeight) {
-    selectionSearch.hidePopover();
+    selectionSearch.hidePopover?.();
+    if (!selectionSearch.hidePopover) selectionSearch.hidden=true;
     return;
   }
   const parent = dialog.open ? dialog : document.body;
@@ -240,7 +249,8 @@ function updateSelection() {
   selectionSearch.dataset.word = word;
   selectionSearch.textContent = '搜索';
   selectionSearch.setAttribute('aria-label','搜索 ' + word);
-  selectionSearch.showPopover();
+  if(selectionSearch.showPopover) selectionSearch.showPopover();
+  else selectionSearch.hidden=false;
   selectionSearch.style.left = Math.max(6, Math.min(innerWidth - selectionSearch.offsetWidth - 6, rect.left)) + 'px';
   selectionSearch.style.top = (rect.top > selectionSearch.offsetHeight + 8 ? rect.top - selectionSearch.offsetHeight - 6 : rect.bottom + 6) + 'px';
 }
@@ -250,7 +260,8 @@ window.addEventListener('resize', updateSelection);
 selectionSearch.addEventListener('pointerdown', event => event.preventDefault());
 async function openWordDialog(word) {
   const request = ++dialogRequest;
-  selectionSearch.hidePopover();
+  selectionSearch.hidePopover?.();
+    if (!selectionSearch.hidePopover) selectionSearch.hidden=true;
   window.getSelection().removeAllRanges();
   dialogEntry.replaceChildren(status('正在查询 ' + word + '…'));
   if (!dialog.open) dialog.showModal();
@@ -264,7 +275,8 @@ selectionSearch.addEventListener('click',()=>openWordDialog(selectionSearch.data
 document.querySelector('#dismiss').onclick = () => dialog.close();
 dialog.addEventListener('close', () => {
   dialogRequest++;
-  selectionSearch.hidePopover();
+  selectionSearch.hidePopover?.();
+    if (!selectionSearch.hidePopover) selectionSearch.hidden=true;
   document.body.append(selectionSearch);
 });
 
@@ -274,6 +286,8 @@ document.addEventListener('click', event => {
   const {search:word,quick:preview,expand,close,speak} = target.dataset;
   if (preview && !dialog.open && !window.getSelection()?.toString().trim()) lookup(preview);
   if (word || expand) {
+    if(dialog.open) dialog.close();
+    if(location.hash!=='#dictionary') location.hash='#dictionary';
     search(word || expand);
     entry.scrollIntoView({block:'nearest'});
   }
@@ -286,5 +300,89 @@ document.addEventListener('click', event => {
   }
 });
 document.addEventListener('keydown', event => {if (event.key === 'Escape') resetQuick();});
+
+const suggestions = document.getElementById('matches');
+let pendingSuggestions;
+let activeIndex = -1;
+function closeMatches() {
+  clearTimeout(pendingSuggestions);
+  suggestions.hidden = true;
+  activeIndex = -1;
+  query.setAttribute('aria-expanded','false');
+  query.removeAttribute('aria-activedescendant');
+}
+query.addEventListener('input', () => {
+  closeMatches();
+  const prefix = query.value.trim().toLowerCase();
+  if (!/^[a-z]{2,35}$/.test(prefix)) return;
+  pendingSuggestions = setTimeout(async () => {
+    const shard = await loadShard(prefix);
+    if (document.activeElement !== query || query.value.trim().toLowerCase() !== prefix) return;
+    const words = Object.keys(shard).filter(w => w.startsWith(prefix) && valid.test(w) && shard[w][1])
+      .sort((a,b) => a.length-b.length || a.localeCompare(b)).slice(0,6);
+    if (!words.length) return;
+    suggestions.replaceChildren(...words.map((word,i) => {
+      const option = button('', 'search', word);
+      option.append(element('span',word),element('small',shard[word][2]?.split('\\n')[0]));
+      option.id = 'match-'+i;
+      option.tabIndex = -1;
+      option.setAttribute('role','option');
+      return option;
+    }));
+    suggestions.hidden = false;
+    query.setAttribute('aria-expanded','true');
+  },160);
+});
+suggestions.addEventListener('mousedown',event=>event.preventDefault());
+document.addEventListener('pointerdown',event=>{
+  if (event.target!==query && !suggestions.contains(event.target)) closeMatches();
+});
+query.addEventListener('keydown',event=>{
+  if (suggestions.hidden) return;
+  if (event.key==='Escape'||event.key==='Tab') return closeMatches();
+  const options = [...suggestions.children];
+  if (event.key==='Enter' && activeIndex>=0) {
+    event.preventDefault();
+    options[activeIndex].click();
+  }
+  if (!['ArrowDown','ArrowUp'].includes(event.key)) return;
+  event.preventDefault();
+  if (activeIndex<0) activeIndex=event.key==='ArrowDown'?0:options.length-1;
+  else activeIndex=(activeIndex+(event.key==='ArrowDown'?1:-1)+options.length)%options.length;
+  options.forEach((option,i)=>option.setAttribute('aria-selected',String(i===activeIndex)));
+  query.setAttribute('aria-activedescendant',options[activeIndex].id);
+});
+
+const irregularForms = new Map(Object.entries({
+  went:'go',gone:'go',ran:'run',running:'run',children:'child',women:'woman',men:'man',
+  mice:'mouse',feet:'foot',teeth:'tooth',bought:'buy',brought:'bring',thought:'think',
+  written:'write',wrote:'write',saw:'see',seen:'see',did:'do',done:'do',ate:'eat',
+  eaten:'eat',made:'make',took:'take',taken:'take',gave:'give',given:'give',better:'good',
+  best:'good',was:'be',were:'be',been:'be',had:'have',has:'have',studies:'study'
+}));
+function showRelated(target,word,result) {
+  const base = irregularForms.get(word) || result.chinese?.match(/(?:^|[（\s])([a-z]+)的(?:复数|过去式|过去分词|现在分词|第三人称)/i)?.[1];
+  if (base && base!==word) {
+    const line=element('div','','related');
+    line.append('原形 ',button(base,'search',base,'secondary'));
+    target.append(line);
+  }
+  const slot=element('div','','usage');
+  target.append(slot);
+  examplesFor(word).then(pair=>{
+    if (!pair || !slot.isConnected) return;
+    slot.append(element('h3','IN CONTEXT','section-title'),interactiveText('p',pair[0],'context-definition'),interactiveText('p',pair[1],'card-example'));
+  });
+}
+const usageFiles = new Map();
+async function examplesFor(word){
+  const initial=word[0];
+  if(!usageFiles.has(initial)){
+    usageFiles.set(initial,jsonFile('examples/'+initial+'.json').catch(()=>{usageFiles.delete(initial);return {};}));
+  }
+  const examples=await usageFiles.get(initial);
+  return Object.hasOwn(examples,word)?examples[word]:null;
+}
+
 renderRecent();
 search('serendipity',false);

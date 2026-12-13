@@ -16,8 +16,9 @@
     <form id="search" role="search">
       <label class="sr" for="query">输入英文单词或短语</label>
       <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
-      <input id="query" type="search" placeholder="输入英文单词或短语" autocomplete="off" required maxlength="80">
+      <input id="query" role="combobox" aria-controls="matches" aria-autocomplete="list" aria-expanded="false" spellcheck="false" autocapitalize="none" type="search" placeholder="输入英文单词或短语" autocomplete="off" required maxlength="80">
       <button class="search-button">查词</button>
+      <div id="matches" role="listbox" aria-label="候选单词" hidden></div>
     </form>
     <div class="suggestions" aria-label="试试这些词"><span>试试看</span> <button data-search="curiosity">curiosity</button><button data-search="serendipity">serendipity</button><button data-search="resilient">resilient</button></div>
   </section>

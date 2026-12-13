@@ -44,7 +44,8 @@ function showPage(){
   });
   stopSound();
   if(dialog.open) dialog.close();
-  selectionSearch.hidePopover();
+  if(selectionSearch.hidePopover) selectionSearch.hidePopover();
+  else selectionSearch.hidden=true;
   window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',showPage);
