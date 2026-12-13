@@ -24,10 +24,10 @@ summary{cursor:pointer}
 .mark.pass{color:#176e36}.mark.miss{color:#ab2929}
 #exercise{margin-top:20px}#exercise button{margin:3px}
 @media(max-width:680px){.library,#test .library{grid-template-columns:1fr}.top{padding:0 12px;gap:4px}nav{gap:1px}nav a{padding:7px 9px}}
-.feng-reaction:not([hidden]){position:fixed;z-index:5;bottom:clamp(20px,5vh,52px);right:clamp(16px,4vw,60px);display:grid;justify-items:center;gap:5px;pointer-events:none}
+.feng-reaction:not([hidden]){position:fixed;z-index:5;bottom:clamp(20px,5vh,52px);right:clamp(16px,4vw,60px);display:grid;justify-items:center;gap:5px;grid-template-rows:auto 38px;pointer-events:none}
 .feng-reaction img{width:clamp(84px,17vw,168px);height:auto;max-height:24vh;object-fit:contain;filter:drop-shadow(0 4px 9px #142b2230)}
 .feng-reaction strong{background:white;border:1px solid var(--line);border-radius:16px;padding:6px 14px}
-.feng-reaction[data-direction=side] img{animation:feng-side .34s ease-in-out 3}
+.feng-reaction[data-direction=side] img{animation:feng-side .86s ease-in-out 2}
 @keyframes feng-side{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px) rotate(-4deg)}75%{transform:translateX(8px) rotate(4deg)}}
 @media(prefers-reduced-motion:reduce){.feng-reaction[data-direction] img{animation:none}}
 .card-layout{grid-template-columns:minmax(0,1.65fr) minmax(240px,1fr)}
@@ -47,3 +47,48 @@ summary{cursor:pointer}
 
 .book-row button{justify-self:start}.top nav{flex-wrap:wrap}@media(max-width:650px){.top{height:auto;align-items:flex-start;flex-direction:column;padding:12px 16px;gap:8px}.top nav{width:100%;justify-content:space-between;gap:4px}.top nav a{font-size:.9rem;padding:6px 2px}}
 
+
+@media (max-width: 760px) {
+  :root { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  main { padding-inline: 12px; }
+  .hero { padding: 24px 0 20px; }
+  .hero h1 { font-size: clamp(2.15rem, 10vw, 3rem); margin: 12px 0; }
+  .hero form { margin: 16px auto 12px; gap: 7px; padding-left: 10px; }
+  .hero .kicker { font-size: .75rem; }
+  .hero p { margin: 10px 0; }
+  .card, .learn-card { padding: 16px; min-width: 0; }
+  #word-dialog { padding: 0 15px 16px; }
+  .head, #card-face, .quick, #exercise { min-width: 0; }
+  .head h2, .learn-card h2[lang=en], .quick .head h3, #exercise h3 {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+    max-width: 100%;
+    line-height: 1.2;
+    margin-block: 0 8px;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+  }
+  .card-definition, .card-example, .context-definition, .senses, .quick p, #word-dialog .senses {
+    font-size: 1rem;
+    line-height: 1.58;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+  }
+  .senses { padding-left: 1.25rem; }
+  .senses li { padding-left: 2px; }
+  .card-example { padding-left: 9px; }
+  .section-title { margin: 16px 0 10px; padding-top: 12px; }
+  .study { padding-top: 18px; }
+  .pron-row { gap: 5px; font-size: .94rem; }
+  .pron-row span { min-width: 0; overflow-wrap: anywhere; }
+  .learn-card .reverse-prompt { font-size: 1.25rem; }
+  #matches span { font-size: 1rem; max-width: 100%; overflow-wrap: normal; }
+  .book-row { grid-template-columns: minmax(0,1fr) auto; }
+  .book-row strong, .option, .book-title, .recent button { max-width: 100%; overflow-wrap: normal; overflow-x: auto; }
+  #exercise h3 { overflow-wrap: normal; }
+  .workspace, .library, #test .library { grid-template-columns: minmax(0,1fr); }
+  .head, .senses, .card-example, .card-definition, .context-definition, #card-face, #exercise, #matches button {
+    overflow-x: auto;
+  }
+}

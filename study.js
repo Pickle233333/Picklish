@@ -10,22 +10,52 @@ portrait.src='feng/face.png';
 const caption=element('strong');
 reaction.append(portrait,caption);
 byId('test').append(reaction);
-const cheers=new Audio('feng/02.wav');
-let reactionTimer;
+// The first second of the clip is silent, so playback can start on the answer tap.
+const cheers=new Audio('feng/cheer.wav');
+cheers.preload='auto';
+let portraitLoaded=false;
+const portraitReady=portrait.decode().catch(()=>{}).then(()=>{portraitLoaded=true;});
+let reactionTimer, reactionFrame, reactionId=0;
 function hideReaction(){
+  reactionId++;
   clearTimeout(reactionTimer);
+  cancelAnimationFrame(reactionFrame);
   cheers.pause();
   reaction.hidden=true;
+  caption.hidden=true;
+  delete reaction.dataset.direction;
 }
-function showReaction(){
+async function showReaction(){
   hideReaction();
   stopSound();
-  caption.textContent='这是个好事！';
-  reaction.dataset.direction='side';
-  reaction.hidden=false;
+  const id=reactionId;
   cheers.currentTime=0;
-  cheers.play().catch(()=>{});
-  reactionTimer=setTimeout(hideReaction,1500);
+  cheers.muted=!portraitLoaded;
+  const playable=cheers.play().then(()=>true,()=>false);
+  await portraitReady;
+  if(id!==reactionId)return;
+  reaction.hidden=false;
+  const visibleAt=performance.now();
+  if(cheers.muted){
+    cheers.currentTime=0;
+    cheers.muted=false;
+  }
+  const playing=await Promise.race([playable,new Promise(resolve=>setTimeout(()=>resolve(false),2500))]);
+  if(id!==reactionId)return;
+  if(!playing)cheers.pause();
+  function animate(){
+    if(id!==reactionId)return;
+    const elapsed=performance.now()-visibleAt;
+    if(elapsed<1000 || (playing && cheers.currentTime<1 && elapsed<4000)){
+      reactionFrame=requestAnimationFrame(animate);
+      return;
+    }
+    caption.textContent='这是个好事！';
+    caption.hidden=false;
+    reaction.dataset.direction='side';
+    reactionTimer=setTimeout(hideReaction,1850);
+  }
+  animate();
 }
 function action(label,fn,cls='secondary') {
   const b=element('button',label,cls);

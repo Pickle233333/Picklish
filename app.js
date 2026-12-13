@@ -386,3 +386,32 @@ async function examplesFor(word){
 
 renderRecent();
 search('serendipity',false);
+
+// Measure the longest word so phrases can wrap at spaces without splitting a word.
+const narrowScreen = matchMedia('(max-width: 760px)');
+const wordSelector = '.head h2, .quick .head h3, .learn-card h2[lang=en], #exercise h3, .book-row strong, .book-title, .option, .recent button';
+const measureWord = document.createElement('canvas').getContext('2d');
+function fitWordTitles() {
+  for (const title of document.querySelectorAll(wordSelector)) {
+    title.style.removeProperty('font-size');
+    if (!narrowScreen.matches || !title.clientWidth || !measureWord) continue;
+    const words = title.textContent.match(/[a-zA-Z]+(?:[-’'][a-zA-Z]+)*/g);
+    if (!words) continue;
+    const style = getComputedStyle(title);
+    const width = title.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    measureWord.font = [style.fontStyle,style.fontWeight,style.fontSize,style.fontFamily].join(' ');
+    const longest = Math.max(...words.map(word => measureWord.measureText(word).width));
+    if (longest > width && width > 0) {
+      title.style.fontSize = Math.max(14, Math.floor(parseFloat(style.fontSize) * (width-2) / longest)) + 'px';
+    }
+  }
+}
+let fitFrame;
+function scheduleFit() {
+  cancelAnimationFrame(fitFrame);
+  fitFrame = requestAnimationFrame(fitWordTitles);
+}
+new MutationObserver(scheduleFit).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','open']});
+window.addEventListener('resize',scheduleFit);
+document.fonts?.ready.then(scheduleFit);
+scheduleFit();
